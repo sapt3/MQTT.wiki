@@ -14,9 +14,9 @@ The JSON data is of the following structure <br>
 ````{ 
 "deviceNum" = "1",
  "command" = "on"
-}````
-The JSON data is then parsed and published to the broker i.e <br> mosquitto to the topic ````device/control````
-The topic is then updated with the updated parameters. <br>
+}```` <br>
+The JSON data is then parsed and published to the broker i.e  mosquitto to the topic ````device/control````
+The topic is then updated with the updated parameters. 
 Then a message is sent to all devices subscribed to the same topic i.e. they are notified of all changes regarding the switch state.
 ***
 
